@@ -2,7 +2,7 @@
 
 Leve os números pelas pontes até o buraco, some, dobre e multiplique para cumprir as missões!
 
-**▶ Jogar:** https://r4fn.github.io/fabrica-de-numeros/
+**▶ Jogar:** https://theo-creator-games.github.io/fabrica-de-numeros/
 
 ## Como jogar
 - **Ponte**: arraste de um quadrado com número até o buraco
